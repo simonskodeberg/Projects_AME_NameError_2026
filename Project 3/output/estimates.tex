@@ -10,33 +10,33 @@
  & Estimate & SE & Estimate & SE \\
 \midrule
 \textit{Civilian race} & & & & \\
-Black & 0.276 & 0.814 & 0.167 & 0.296 \\
-Hispanic & 0.920 & 0.638 & 0.442$^{*}$ & 0.235 \\
-Other race & $-$0.058 & 1.167 & 0.132 & 0.420 \\
+Black & 0.276 & 0.756 & 0.167 & 0.309 \\
+Hispanic & 0.920 & 0.600 & 0.442$^{*}$ & 0.251 \\
+Other race & $-$0.058 & 1.094 & 0.132 & 0.401 \\
 \addlinespace
 \textit{Civilian characteristics} & & & & \\
-Male & 1.210$^{**}$ & 0.567 & 0.601$^{***}$ & 0.207 \\
-Age (decades) & 1.436 & 1.236 & 0.543 & 0.385 \\
-Age (decades) squared & $-$0.237 & 0.175 & $-$0.086$^{*}$ & 0.052 \\
-Employed & $-$1.164$^{*}$ & 0.598 & $-$0.513$^{**}$ & 0.219 \\
-Income \$20k--\$50k & 0.316 & 0.599 & 0.129 & 0.235 \\
-Income above \$50k & 0.368 & 0.710 & 0.214 & 0.250 \\
-Population 100k--500k & 1.354$^{**}$ & 0.608 & 0.584$^{**}$ & 0.229 \\
-Population 500k--1m & 1.186 & 1.089 & 0.412 & 0.406 \\
-Population above 1m & 1.373$^{**}$ & 0.678 & 0.492$^{*}$ & 0.276 \\
+Male & 1.210$^{**}$ & 0.604 & 0.601$^{**}$ & 0.261 \\
+Age (decades) & 1.436 & 1.274 & 0.543 & 0.486 \\
+Age (decades) squared & $-$0.237 & 0.173 & $-$0.086 & 0.064 \\
+Employed & $-$1.164$^{**}$ & 0.525 & $-$0.513$^{**}$ & 0.218 \\
+Income \$20k--\$50k & 0.316 & 0.624 & 0.129 & 0.267 \\
+Income above \$50k & 0.368 & 0.624 & 0.214 & 0.251 \\
+Population 100k--500k & 1.354$^{**}$ & 0.557 & 0.584$^{***}$ & 0.224 \\
+Population 500k--1m & 1.186 & 1.098 & 0.412 & 0.464 \\
+Population above 1m & 1.373$^{*}$ & 0.788 & 0.492 & 0.363 \\
 \addlinespace
 \textit{Encounter} & & & & \\
-Daytime & $-$0.416 & 0.540 & $-$0.143 & 0.202 \\
-Traffic stop & $-$1.642$^{**}$ & 0.662 & $-$0.773$^{***}$ & 0.252 \\
-Non-white officer majority & $-$1.041 & 0.775 & $-$0.546$^{*}$ & 0.325 \\
+Daytime & $-$0.416 & 0.504 & $-$0.143 & 0.206 \\
+Traffic stop & $-$1.642$^{***}$ & 0.583 & $-$0.773$^{***}$ & 0.250 \\
+Non-white officer majority & $-$1.041 & 1.113 & $-$0.546 & 0.508 \\
 \addlinespace
 \textit{Civilian behaviour} & & & & \\
-Civilian behaviour & 2.587$^{***}$ & 0.506 & 1.099$^{***}$ & 0.193 \\
+Civilian behaviour & 2.587$^{***}$ & 0.492 & 1.099$^{***}$ & 0.213 \\
 \addlinespace
-Constant & $-$6.983$^{***}$ & 1.970 & $-$3.291$^{***}$ & 0.643 \\
+Constant & $-$6.983$^{***}$ & 2.194 & $-$3.291$^{***}$ & 0.882 \\
 \midrule
-Wald statistic & \multicolumn{2}{c}{2.388} & \multicolumn{2}{c}{3.608} \\
-Wald $p$-value & \multicolumn{2}{c}{0.496} & \multicolumn{2}{c}{0.307} \\
+Wald statistic & \multicolumn{2}{c}{2.528} & \multicolumn{2}{c}{3.112} \\
+Wald $p$-value & \multicolumn{2}{c}{0.470} & \multicolumn{2}{c}{0.375} \\
 Log-likelihood & \multicolumn{2}{c}{$-$84.10} & \multicolumn{2}{c}{$-$83.06} \\
 Observations & \multicolumn{2}{c}{3,799} & \multicolumn{2}{c}{3,799} \\
 Uses of force & \multicolumn{2}{c}{19} & \multicolumn{2}{c}{19} \\
@@ -44,7 +44,7 @@ Uses of force & \multicolumn{2}{c}{19} & \multicolumn{2}{c}{19} \\
 \end{tabular}
 \begin{tablenotes}[flushleft]
 \footnotesize
-\item \textit{Note:} Maximum likelihood estimates of $\boldsymbol{\beta}$ in $\mathrm{P}(y_i = 1 \mid \mathbf{x}_i) = G(\mathbf{x}_i\boldsymbol{\beta})$, with $G = \Lambda$ (logit) and $G = \Phi$ (probit), where $y_i$ indicates any use of force. SE: sandwich standard errors. Reference categories: white civilian, income below \$20k, population below 100k, street stop and white officer majority. The Wald statistic tests $H_0\colon \beta_B = \beta_H = \beta_O = 0$ and is $\chi^2_3$ under $H_0$ (5\% critical value 7.815). $^{*}p<0.1$, $^{**}p<0.05$, $^{***}p<0.01$, for tests against zero.
+\item \textit{Note:} Maximum likelihood estimates of $\boldsymbol{\beta}$ in $\mathrm{P}(y_i = 1 \mid \mathbf{x}_i) = G(\mathbf{x}_i\boldsymbol{\beta})$, with $G = \Lambda$ (logit) and $G = \Phi$ (probit), where $y_i$ indicates any use of force. SE: standard errors from the inverse Hessian. Reference categories: white civilian, income below \$20k, population below 100k, street stop and white officer majority. The Wald statistic tests $H_0\colon \beta_B = \beta_H = \beta_O = 0$ and is $\chi^2_3$ under $H_0$ (5\% critical value 7.815). $^{*}p<0.1$, $^{**}p<0.05$, $^{***}p<0.01$, for tests against zero.
 \item \textit{Source:} Own calculations based on the Police Public Contact Survey (2011).
 \end{tablenotes}
 \end{threeparttable}
